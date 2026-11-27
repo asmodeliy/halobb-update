@@ -1,7 +1,7 @@
 {
- "versionCode": 1,
- "versionName": "1.0",
- "apk": "",
- "sha256": "",
- "notes": ""
+ "versionCode": 3,
+ "versionName": "1.0.1",
+ "apk": "https://drive.usercontent.google.com/download?id=1ZdKaYCSinnau7VdkvT45iDnRvEIX5k3T&export=download&confirm=t",
+ "sha256": "1cc25fb68844e28be59a47e0ec91787d86e884c361e32c395039d18ef94f7df9",
+ "notes": "Gemini 4(하이드로겐) 추가, 모델 목록 정리, 버그 신고 개선"
 }
