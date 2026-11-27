@@ -1,7 +1,7 @@
 {
- "versionCode": 3,
- "versionName": "1.0.1",
- "apk": "https://drive.usercontent.google.com/download?id=1ZdKaYCSinnau7VdkvT45iDnRvEIX5k3T&export=download&confirm=t",
- "sha256": "1cc25fb68844e28be59a47e0ec91787d86e884c361e32c395039d18ef94f7df9",
- "notes": "Gemini 4(하이드로겐) 추가, 모델 목록 정리, 버그 신고 개선"
+ "versionCode": 4,
+ "versionName": "1.0.2",
+ "apk": "https://drive.usercontent.google.com/download?id=1VPZr7s94V8nntoXpoGI_JCWpWssYCh2s&export=download&confirm=t",
+ "sha256": "1373673552e7960b2b8f95efcf9d11e5e47be7c292658ebb9886dc851e198cc4",
+ "notes": "상담으로 개인 루틴 문서 만들기, 프리웨이트 종목·설명 추가, 일반 프로그램과 Ronnie 예시 루틴 분리, 종목 구성 공유(선택)"
 }
