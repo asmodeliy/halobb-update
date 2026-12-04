@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "versionName": "1.0.3",
- "apk": "https://drive.usercontent.google.com/download?id=1P1L4vNOJl5KooK8FQ8qoUPH3uRT94qQW&export=download&confirm=t",
- "sha256": "40ae035bcaf755c8fb413b3e8c2c791468117c1af74142d7f1fbfed1097584ee",
- "notes": "아이콘·화면 새 단장, 기록 경신 배지, 운동 잔디·연속 주, 근육 지도, 운동별 그래프, 체중 대비 근력, 다음 무게 추천, 슈퍼세트, 세트 밀어서 삭제·복사, 휴식 끝 알림음"
+ "versionCode": 6,
+ "versionName": "1.1.0",
+ "apk": "https://drive.usercontent.google.com/download?id=1dQBHCX7ToHTtHOJDWa1KROMuJP6ZFaUv&export=download&confirm=t",
+ "sha256": "67dab19750fb72ed0f295db91942c28dc7e0c25b3b6060b6087c6af8a3ec6c53",
+ "notes": "ChatGPT 구독으로 로그인(ChatGPT로 계속하기), OpenAI·Claude API 키 지원, Claude·Gemini 구독 앱으로 상담 보내기, 다크 모드(시스템/라이트/다크)"
 }
