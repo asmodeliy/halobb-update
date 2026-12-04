@@ -1,7 +1,7 @@
 {
- "versionCode": 4,
- "versionName": "1.0.2",
- "apk": "https://drive.usercontent.google.com/download?id=1VPZr7s94V8nntoXpoGI_JCWpWssYCh2s&export=download&confirm=t",
- "sha256": "1373673552e7960b2b8f95efcf9d11e5e47be7c292658ebb9886dc851e198cc4",
- "notes": "상담으로 개인 루틴 문서 만들기, 프리웨이트 종목·설명 추가, 일반 프로그램과 Ronnie 예시 루틴 분리, 종목 구성 공유(선택)"
+ "versionCode": 5,
+ "versionName": "1.0.3",
+ "apk": "https://drive.usercontent.google.com/download?id=1P1L4vNOJl5KooK8FQ8qoUPH3uRT94qQW&export=download&confirm=t",
+ "sha256": "40ae035bcaf755c8fb413b3e8c2c791468117c1af74142d7f1fbfed1097584ee",
+ "notes": "아이콘·화면 새 단장, 기록 경신 배지, 운동 잔디·연속 주, 근육 지도, 운동별 그래프, 체중 대비 근력, 다음 무게 추천, 슈퍼세트, 세트 밀어서 삭제·복사, 휴식 끝 알림음"
 }
