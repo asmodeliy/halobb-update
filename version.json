@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "versionName": "1.1.1",
- "apk": "https://drive.usercontent.google.com/download?id=1R2HQJmF5VO7iHaKBNJbr7pTEX3B7oauO&export=download&confirm=t",
- "sha256": "c6e3abc4786d689c43cfaf6edbd9198fb40bd92db04e4b3fd858f003f7527d8f",
- "notes": "ChatGPT 로그인 오류 수정: 브라우저에서 돌아온 뒤 연결을 마무리하고, 연결이 잠깐 끊기면 다시 시도"
+ "versionCode": 8,
+ "versionName": "1.2.0",
+ "apk": "https://drive.usercontent.google.com/download?id=1e64o3RhOz9FHx_xq938mOs_BSFOfLWHl&export=download&confirm=t",
+ "sha256": "0cc10566d0934a3a690f7fb2f82d03f33c8225dd5640efaccc6826973a29d759",
+ "notes": "식단 새 단장: 음식 검색(식약처 음식 DB 1.7만 개, 프랜차이즈 포함), g·인분으로 양 고르기, 탄단지 표시, 아침·점심·저녁·간식 구분, 직접 입력·기록 고치기"
 }
