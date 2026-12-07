@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "1.2.0",
- "apk": "https://drive.usercontent.google.com/download?id=1e64o3RhOz9FHx_xq938mOs_BSFOfLWHl&export=download&confirm=t",
- "sha256": "0cc10566d0934a3a690f7fb2f82d03f33c8225dd5640efaccc6826973a29d759",
- "notes": "식단 새 단장: 음식 검색(식약처 음식 DB 1.7만 개, 프랜차이즈 포함), g·인분으로 양 고르기, 탄단지 표시, 아침·점심·저녁·간식 구분, 직접 입력·기록 고치기"
+ "versionCode": 9,
+ "versionName": "1.3.0",
+ "apk": "https://drive.usercontent.google.com/download?id=1dB8V4jjQpJlzlsIfP9vyDy2I-z8kew4C&export=download&confirm=t",
+ "sha256": "d1e538773024eed82aa9176a2d47415e0ba62f5f495a9daf4e6681dc9a19f8d1",
+ "notes": "식단 검색에 가공식품(편의점·브랜드 제품) 추가: 음식+가공식품 34만 개. 처음 검색할 때 식품 DB(약 13MB)를 한 번 받아요 — 와이파이 권장"
 }
