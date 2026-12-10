@@ -1,7 +1,7 @@
 {
- "versionCode": 10,
- "versionName": "1.4.0",
- "apk": "https://drive.usercontent.google.com/download?id=1MMOlh6sMz8ieV5RRiTp6uVBhRyBlxK07&export=download&confirm=t",
- "sha256": "63a506a29aff47895616adf6c8c05b1254a04967e90a861faeb756a7202e941d",
- "notes": "iOS 스타일 새 디자인, 주간 루틴 화면, 세션 평가 화면 정리, 한글 줄바꿈 수정"
+ "versionCode": 11,
+ "versionName": "1.5.0",
+ "apk": "https://drive.usercontent.google.com/download?id=1Xd0u1zKYyc9PM_HZJuxWojupzEUuVJhH&export=download&confirm=t",
+ "sha256": "bbdcebb2d6506ab9166fbfee8887f6f7ef1f96970c1d33bb17b6ed2cfd350376",
+ "notes": "안정성 개선"
 }
