@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "1.5.0",
- "apk": "https://drive.usercontent.google.com/download?id=1Xd0u1zKYyc9PM_HZJuxWojupzEUuVJhH&export=download&confirm=t",
- "sha256": "bbdcebb2d6506ab9166fbfee8887f6f7ef1f96970c1d33bb17b6ed2cfd350376",
- "notes": "안정성 개선"
+ "versionCode": 12,
+ "versionName": "1.6.0",
+ "apk": "https://drive.usercontent.google.com/download?id=1CTePItpwZBHNK3gdcboKO9Ies_NE8ZF3&export=download&confirm=t",
+ "sha256": "dd1f3eeef2de89fd21ce45733e58dca46a0d9a5bdc98898461695055bbf44afb",
+ "notes": "훈련 방향 설정, AI 없이 루틴 초안 만들기, 파트너와 같이 운동(보조 요청, 강제 반복 기록)"
 }
