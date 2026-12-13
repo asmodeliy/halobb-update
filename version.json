@@ -1,7 +1,7 @@
 {
- "versionCode": 12,
- "versionName": "1.6.0",
+ "versionCode": 13,
+ "versionName": "1.7.0",
  "apk": "https://drive.usercontent.google.com/download?id=1CTePItpwZBHNK3gdcboKO9Ies_NE8ZF3&export=download&confirm=t",
- "sha256": "dd1f3eeef2de89fd21ce45733e58dca46a0d9a5bdc98898461695055bbf44afb",
- "notes": "훈련 방향 설정, AI 없이 루틴 초안 만들기, 파트너와 같이 운동(보조 요청, 강제 반복 기록)"
+ "sha256": "417be9b628e6aa568ede3ab933c8544ee6f7f7d47754ec6ad20ac74e321245c1",
+ "notes": "종목별 탑세트·백오프 설정, RIR에 따른 중량 조절 안내, 운동 계획과 기록 화면 개선. 운동 탭에서 날짜를 선택해 탑세트 무게와 횟수를 정할 수 있어요."
 }
