@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "1.7.0",
- "apk": "https://drive.usercontent.google.com/download?id=1CTePItpwZBHNK3gdcboKO9Ies_NE8ZF3&export=download&confirm=t",
- "sha256": "417be9b628e6aa568ede3ab933c8544ee6f7f7d47754ec6ad20ac74e321245c1",
- "notes": "종목별 탑세트·백오프 설정, RIR에 따른 중량 조절 안내, 운동 계획과 기록 화면 개선. 운동 탭에서 날짜를 선택해 탑세트 무게와 횟수를 정할 수 있어요."
+ "versionCode": 14,
+ "versionName": "1.8.0",
+ "apk": "https://drive.usercontent.google.com/download?id=1VsuxUbgy5pn9ASxiK6tDmT_bQgv1Bk2b&export=download&confirm=t",
+ "sha256": "cfea9a29b23835146971feac41b4d2bf09bf24ec8f5a8035b1c90b661431647f",
+ "notes": "화면 디자인을 새로 바꿨어요. 파트너가 보조를 요청하면 화면 전체로 알려 주고 '가는 중'으로 답할 수 있어요. 앱을 다시 열 때 가끔 오류 화면이 뜨던 문제를 고쳤어요."
 }
