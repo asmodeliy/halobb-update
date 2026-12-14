@@ -1,7 +1,7 @@
 {
- "versionCode": 16,
- "versionName": "1.8.2",
- "apk": "https://drive.usercontent.google.com/download?id=1nyswAcAmDYqXsgNbgtTE52_NPGeYhrBy&export=download&confirm=t",
- "sha256": "a0ecfe366defabe28c989efc91baaa317bf87bed44c6438e7fe4851a7e92c96e",
- "notes": "운동 없이 세션을 시작하면 오늘 화면이 안 열리던 오류를 고쳤어요. 루틴 초안을 오늘부터 시작할 수 있어요."
+ "versionCode": 17,
+ "versionName": "1.8.3",
+ "apk": "https://drive.usercontent.google.com/download?id=1xlOz9KVF3STvlvTz5FMmX3Sp_mMf1cv2&export=download&confirm=t",
+ "sha256": "473c98bc165c1d0fb54908001d527acca39bba5fa4e1c9ac68c1a054865778b2",
+ "notes": "무게를 자동으로 추천해요. 오늘 화면에서 무게 자동 추천을 누르고 성별, 체중, 운동 경력을 고르세요. 첫 세트 뒤 RIR을 누르면 다음 세트 무게도 맞춰요."
 }
