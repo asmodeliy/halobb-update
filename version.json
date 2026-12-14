@@ -1,7 +1,7 @@
 {
- "versionCode": 14,
- "versionName": "1.8.0",
- "apk": "https://drive.usercontent.google.com/download?id=1VsuxUbgy5pn9ASxiK6tDmT_bQgv1Bk2b&export=download&confirm=t",
- "sha256": "cfea9a29b23835146971feac41b4d2bf09bf24ec8f5a8035b1c90b661431647f",
- "notes": "화면 디자인을 새로 바꿨어요. 파트너가 보조를 요청하면 화면 전체로 알려 주고 '가는 중'으로 답할 수 있어요. 앱을 다시 열 때 가끔 오류 화면이 뜨던 문제를 고쳤어요."
+ "versionCode": 15,
+ "versionName": "1.8.1",
+ "apk": "https://drive.usercontent.google.com/download?id=17u0_E5LLEICwBGNEWt78zTfC9mem8wJp&export=download&confirm=t",
+ "sha256": "f3effcbe1fb1a5c243d4e09b2dcc85adbd27fd7977899b7ccad26fa64c5f32f8",
+ "notes": "처음 열면 AI 없이 바로 루틴을 만들 수 있어요. 계획이 없을 때 오늘 화면에 루틴 만들기 버튼이 나와요. 앱을 열 때마다 AI 상담 화면이 뜨던 문제를 고쳤어요."
 }
