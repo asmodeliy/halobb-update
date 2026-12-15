@@ -1,7 +1,7 @@
 {
- "versionCode": 17,
- "versionName": "1.8.3",
- "apk": "https://drive.usercontent.google.com/download?id=1xlOz9KVF3STvlvTz5FMmX3Sp_mMf1cv2&export=download&confirm=t",
- "sha256": "473c98bc165c1d0fb54908001d527acca39bba5fa4e1c9ac68c1a054865778b2",
- "notes": "무게를 자동으로 추천해요. 오늘 화면에서 무게 자동 추천을 누르고 성별, 체중, 운동 경력을 고르세요. 첫 세트 뒤 RIR을 누르면 다음 세트 무게도 맞춰요."
+ "versionCode": 18,
+ "versionName": "1.8.4",
+ "apk": "https://drive.usercontent.google.com/download?id=1G09UDv5xLZYzQpu2AEZWBGx3ESsrMQeL&export=download&confirm=t",
+ "sha256": "a894d41208878a3cff4f57dbd2a725e218584141b2e5b4355372d4850db58bdf",
+ "notes": "빈 세션에서 시작해도 운동 화면과 RIR 버튼이 나와요\n편집 화면에서 RIR만 적은 세트도 저장돼요\n운동 그림이 또렷해지고 머신 운동 설명이 생겼어요\n날짜를 비우고 저장해 생기던 기록 오류를 고쳤어요\n배치도 확대 버튼 등 안 눌리던 버튼을 고쳤어요"
 }
