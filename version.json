@@ -1,7 +1,7 @@
 {
- "versionCode": 18,
- "versionName": "1.8.4",
- "apk": "https://drive.usercontent.google.com/download?id=1G09UDv5xLZYzQpu2AEZWBGx3ESsrMQeL&export=download&confirm=t",
- "sha256": "a894d41208878a3cff4f57dbd2a725e218584141b2e5b4355372d4850db58bdf",
- "notes": "빈 세션에서 시작해도 운동 화면과 RIR 버튼이 나와요\n편집 화면에서 RIR만 적은 세트도 저장돼요\n운동 그림이 또렷해지고 머신 운동 설명이 생겼어요\n날짜를 비우고 저장해 생기던 기록 오류를 고쳤어요\n배치도 확대 버튼 등 안 눌리던 버튼을 고쳤어요"
+ "versionCode": 19,
+ "versionName": "1.8.5",
+ "apk": "https://drive.usercontent.google.com/download?id=1XsL2bbBu4zym9Zreoelh9ZZdBdyFPMxF&export=download&confirm=t",
+ "sha256": "7174550fef1c62a5b00ef4d747b5411c8f4f4232dcc9b67b457e7f83c5eb50c2",
+ "notes": "추천 루틴을 앱에서 바로 받아 적용할 수 있어요\n계획을 가져와도 프로필이 지워지지 않아요"
 }
