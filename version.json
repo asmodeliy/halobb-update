@@ -1,7 +1,7 @@
 {
- "versionCode": 19,
- "versionName": "1.8.5",
- "apk": "https://drive.usercontent.google.com/download?id=1XsL2bbBu4zym9Zreoelh9ZZdBdyFPMxF&export=download&confirm=t",
- "sha256": "7174550fef1c62a5b00ef4d747b5411c8f4f4232dcc9b67b457e7f83c5eb50c2",
- "notes": "추천 루틴을 앱에서 바로 받아 적용할 수 있어요\n계획을 가져와도 프로필이 지워지지 않아요"
+ "versionCode": 20,
+ "versionName": "1.8.6",
+ "apk": "https://drive.usercontent.google.com/download?id=1OSWmViIMHwIu47BZeRfOm-kPcTaJVrjB&export=download&confirm=t",
+ "sha256": "fa47f85c8f106f289865407c54ffdfdd35bdfe022111697a14975b4c93c9bd82",
+ "notes": "운동한 날짜를 바꿀 수 있어요\n빠진 운동을 오늘 이어서 할 수 있어요"
 }
