@@ -1,7 +1,7 @@
 {
- "versionCode": 20,
- "versionName": "1.8.6",
- "apk": "https://drive.usercontent.google.com/download?id=1OSWmViIMHwIu47BZeRfOm-kPcTaJVrjB&export=download&confirm=t",
- "sha256": "fa47f85c8f106f289865407c54ffdfdd35bdfe022111697a14975b4c93c9bd82",
- "notes": "운동한 날짜를 바꿀 수 있어요\n빠진 운동을 오늘 이어서 할 수 있어요"
+ "versionCode": 21,
+ "versionName": "1.8.7",
+ "apk": "https://drive.usercontent.google.com/download?id=1blyC-emKjM78m0N1dTxYj2uBZtzvho1U&export=download&confirm=t",
+ "sha256": "69287381c52edbf0818bb31ada799027b20df96846d2f4caafc8da1674fb4ebe",
+ "notes": "빠진 운동 이어서 하기, 운동 날짜 변경, 계획 자동 연장이 생겼어요. 운동 중 버튼이 누르기 쉬워졌고, 세트를 다 끝내면 바로 저장할 수 있어요."
 }
